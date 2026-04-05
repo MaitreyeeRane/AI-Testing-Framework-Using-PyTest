@@ -35,8 +35,8 @@ The framework is designed with modular architecture, making it easy to extend, m
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/your-username/api-testing-framework.git
-cd api-testing-framework
+git clone  https://github.com/MaitreyeeRane/AI-Testing-Framework-Using-PyTest
+cd python-pytest-api-testing-main
 ```
 
 ### 2️⃣ Install dependencies
