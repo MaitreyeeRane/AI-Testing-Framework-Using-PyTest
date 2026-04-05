@@ -30,25 +30,6 @@ The framework is designed with modular architecture, making it easy to extend, m
 
 ---
 
-## 📂 Project Structure
-
-```
-api-testing-framework/
-│
-├── tests/              # Test cases for API endpoints
-├── utils/              # Reusable functions (API client, helpers)
-├── config/             # Configuration and environment settings
-├── data/               # Test data (JSON/CSV)
-├── reports/            # Sample test reports
-│
-├── conftest.py         # PyTest fixtures and setup
-├── pytest.ini          # PyTest configuration
-├── requirements.txt    # Project dependencies
-└── README.md
-```
-
----
-
 ## ⚙️ Setup Instructions
 
 ### 1️⃣ Clone the repository
@@ -102,15 +83,6 @@ pytest --html=reports/report.html
 - Implemented reusable components for scalable testing
 - Gained hands-on experience with PyTest fixtures and automation workflows
 - Understood real-world API validation strategies
-
----
-
-## 📬 Contact
-
-If you have any suggestions or feedback, feel free to connect:
-
-- GitHub: https://github.com/your-username
-- LinkedIn: https://linkedin.com/in/your-profile
 
 ---
 
